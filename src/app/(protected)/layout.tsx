@@ -1,7 +1,9 @@
 import React from 'react'
 
-export const layout = () => {
+const Sidebar = () => {
   return (
-    <div>layout</div>
+    <div>Sidebar</div>
   )
 }
+
+export default Sidebar
